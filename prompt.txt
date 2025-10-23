@@ -1,0 +1,11 @@
+**Yêu cầu:**
+
+Thiết kế **một website tổng hợp thông tin** về sự kiện kỷ niệm quốc khánh 2/9.
+
+**Tiêu chí:**
+
+- Thông tin **đầy đủ, tin cậy, bố cục logic**.
+- **Giao diện thẩm mỹ, thân thiện người dùng.**
+- Hỗ trợ **web desktop & mobile**.
+- **Triển khai trên: railway.com**
+- Code bao gồm cả frontend và backend
